@@ -33,13 +33,13 @@ class TestBodemdiepteintervalSearch(AbstractTestSearch):
     wfs_field = 'ondergrens_bereikt'
     xml_field = None
 
-    valid_returnfields = ReturnFieldList.from_field_names('pkey_diepteinterval', 'naam', 'bovengrens1_cm')
+    valid_returnfields = ReturnFieldList.from_field_names('pkey_diepteinterval', 'naam', 'bovengrens1_m')
     valid_returnfields_subtype = None
     valid_returnfields_extra = ReturnFieldList.from_field_names('pkey_diepteinterval', 'naam', 'Aantal_monsters')
 
     df_default_columns = [
         'pkey_diepteinterval', 'pkey_bodemopbouw', 'pkey_bodemlocatie',
-        'nr', 'type', 'naam', 'bovengrens1_cm', 'bovengrens2_cm',
-        'ondergrens1_cm', 'ondergrens2_cm', 'ondergrens_bereikt',
+        'nr', 'type', 'naam', 'bovengrens1_m', 'bovengrens2_m',
+        'ondergrens1_m', 'ondergrens2_m', 'ondergrens_bereikt',
         'grensduidelijkheid', 'grensregelmatigheid', 'beschrijving', 'x', 'y',
         'mv_mtaw']

@@ -376,8 +376,8 @@ class RequestPFASdata:
                 return_fields=(
                     "pkey_diepteinterval",
                     "pkey_bodemlocatie",
-                    "bovengrens1_cm",
-                    "ondergrens1_cm",
+                    "bovengrens1_m",
+                    "ondergrens1_m",
                 ),
             )
             if not df_bd.empty:
@@ -387,8 +387,8 @@ class RequestPFASdata:
                         [
                             "pkey_diepteinterval",
                             "pkey_bodemlocatie",
-                            "bovengrens1_cm",
-                            "ondergrens1_cm",
+                            "bovengrens1_m",
+                            "ondergrens1_m",
                         ]
                     ],
                     on="pkey_diepteinterval",
@@ -403,18 +403,18 @@ class RequestPFASdata:
                 df["diepte_van_m"] = (
                     df["diepte_van_m"]
                     .infer_objects(copy=False)
-                    .fillna(df["bovengrens1_cm"] / 100)
+                    .fillna(df["bovengrens1_m"])
                 )
                 df["diepte_tot_m"] = (
                     df["diepte_tot_m"]
                     .infer_objects(copy=False)
-                    .fillna(df["ondergrens1_cm"] / 100)
+                    .fillna(df["ondergrens1_m"])
                 )
                 df = df.drop(
                     columns=[
                         "pkey_bodemlocatie_from_bd",
-                        "bovengrens1_cm",
-                        "ondergrens1_cm",
+                        "bovengrens1_m",
+                        "ondergrens1_m",
                     ]
                 )
 

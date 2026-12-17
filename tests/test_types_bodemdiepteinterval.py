@@ -23,15 +23,15 @@ class TestBodemdiepteinterval(AbstractTestTypes):
 
     field_names = [
         'pkey_diepteinterval', 'pkey_bodemopbouw', 'pkey_bodemlocatie',
-        'nr', 'type', 'naam', 'bovengrens1_cm', 'bovengrens2_cm',
-        'ondergrens1_cm', 'ondergrens2_cm', 'ondergrens_bereikt',
+        'nr', 'type', 'naam', 'bovengrens1_m', 'bovengrens2_m',
+        'ondergrens1_m', 'ondergrens2_m', 'ondergrens_bereikt',
         'grensduidelijkheid', 'grensregelmatigheid', 'beschrijving', 'x', 'y',
         'mv_mtaw']
     field_names_subtypes = []
     field_names_nosubtypes = [
         'pkey_diepteinterval', 'pkey_bodemopbouw', 'pkey_bodemlocatie',
-        'nr', 'type', 'naam', 'bovengrens1_cm', 'bovengrens2_cm',
-        'ondergrens1_cm', 'ondergrens2_cm', 'ondergrens_bereikt',
+        'nr', 'type', 'naam', 'bovengrens1_m', 'bovengrens2_m',
+        'ondergrens1_m', 'ondergrens2_m', 'ondergrens_bereikt',
         'grensduidelijkheid', 'grensregelmatigheid', 'beschrijving', 'x', 'y',
         'mv_mtaw']
 

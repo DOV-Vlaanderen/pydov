@@ -125,10 +125,10 @@ Default dataframe output
         nr,Bodemdiepteinterval,1,integer,3
         type,Bodemdiepteinterval,1,string,horizont
         naam,Bodemdiepteinterval,1,string,Bg
-        bovengrens1_cm,Bodemdiepteinterval,1,float,40.0
-        bovengrens2_cm,Bodemdiepteinterval,1,float,NaN
-        ondergrens1_cm,Bodemdiepteinterval,1,float,65.0
-        ondergrens2_cm,Bodemdiepteinterval,1,float,NaN
+        bovengrens1_m,Bodemdiepteinterval,1,float,0.4
+        bovengrens2_m,Bodemdiepteinterval,1,float,NaN
+        ondergrens1_m,Bodemdiepteinterval,1,float,0.65
+        ondergrens2_m,Bodemdiepteinterval,1,float,NaN
         ondergrens_bereikt,Bodemdiepteinterval,1,string,NVT
         grensduidelijkheid,Bodemdiepteinterval,1,string,abrupt - overgang 0-2 cm breed
         grensregelmatigheid,Bodemdiepteinterval,1,string,bijna vlak
